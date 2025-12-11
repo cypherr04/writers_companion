@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1003145131000",
+    "project_id": "writers-companion-b4eab",
+    "storage_bucket": "writers-companion-b4eab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1003145131000:android:5f2ee6273c1a68c6dcdc0d",
+        "android_client_info": {
+          "package_name": "com.example.writers_companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBm1qTb6eqkB9eEHFcxw_FtNN6YeoTDWjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
